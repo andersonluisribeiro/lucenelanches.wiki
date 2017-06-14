@@ -9,7 +9,45 @@ Agilidade no desenvolvimento de aplicações e serviços java, um excelente ferr
 * MVC Completo
 * Injeção de dependências
 * Deploy automatizado
-* Entre outras
+* Agilidade
+
+## JPA com Hibernate
+
+O Hibernate é um dos frameworks ORM mais utilizados no mundo java, com ele temos:
+
+* Agilidade no desenvolvimento de sistemas java com bancos de dados relacionais
+* Fácil mapeamento objeto relacional através de annotations
+* Nos permite trabalhar mais a orientação a objetos
+* Performance otimizada
+* Agilidade
+
+## JPA com Hibernate
+
+O Hibernate é um dos frameworks ORM mais utilizados no mundo java, com ele temos:
+
+* Agilidade no desenvolvimento de sistemas java com bancos de dados relacionais
+* Fácil mapeamento objeto relacional através de annotations
+* Nos permite trabalhar mais a orientação a objetos
+* Performance otimizada
+* Agilidade
+
+## Spring Data
+
+Ferramental e abstração para persistência de dados, possibilita:
+
+* Agilidade no desenvolvimento
+* Código mai enxuto
+* Ter várias operações de CRUD já programadas
+* Otimizado para performance
+
+## Spring Security
+
+Ferramental e abstração para segurança de aplicações web, possibilita:
+
+* Agilidade no desenvolvimento
+* Código mai enxuto
+* Um excelente ferramental para segurança de aplicações web
+* Otimizado para performance
 
 ## JQuery
 
