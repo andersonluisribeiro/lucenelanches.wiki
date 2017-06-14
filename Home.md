@@ -58,9 +58,24 @@ Umas das biblioteca para Javascript mais famosa do mundo, possibilita:
 * Fácil manipulação do DOM
 * Otimizado para performance
 * Entre outras
+
+## Materializecss
+
+Framework front-end com implementação de Material Design, possibilita:
+
+* Desenvolver aplicações web mais elegantes
+* Facilidades para trabalhar com Material Design
+* Componentes prontos e customizáveis
+* Integração com JQuery
  
+## Docker
 
+Ferramenta para adminstração de conteineres, possibilita:
 
+* Conteinerizar a aplicação, separando o ambiente de execução do SO hospedeiro
+* Escalar melhor a aplicação através de conteineres
+* Falicita o processo de deploy
+* O mesmo ambiente de desenvolvimento, produção e testes
  
 
 
