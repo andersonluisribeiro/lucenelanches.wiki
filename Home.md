@@ -1,7 +1,7 @@
 
-#Tecnologias utilizadas no projeto
+# Tecnologias utilizadas no projeto
 
-##Spring Boot
+## Spring Boot
 
 Agilidade no desenvolvimento de aplicações e serviços java, um excelente ferramental para o desenvolvedor. Além de:
 
