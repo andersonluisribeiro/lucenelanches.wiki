@@ -10,6 +10,16 @@ Agilidade no desenvolvimento de aplicações e serviços java, um excelente ferr
 * Injeção de dependências
 * Deploy automatizado
 * Entre outras
+
+## JQuery
+
+Umas das biblioteca para Javascript mais famosa do mundo, possibilita:
+
+* Agilidade no desenvolvimento de sistemas web
+* Código mai enxuto
+* Fácil manipulação do DOM
+* Otimizado para performance
+* Entre outras
  
 
 
