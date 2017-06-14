@@ -11,15 +11,15 @@ Agilidade no desenvolvimento de aplicações e serviços java, um excelente ferr
 * Deploy automatizado
 * Agilidade
 
-## JPA com Hibernate
+## Spring MVC
 
-O Hibernate é um dos frameworks ORM mais utilizados no mundo java, com ele temos:
+O Hibernate é um dos frameworks MVC mais utilizados no mundo java, com ele temos:
 
-* Agilidade no desenvolvimento de sistemas java com bancos de dados relacionais
+* Agilidade no desenvolvimento de sistemas Java Web
 * Fácil mapeamento objeto relacional através de annotations
-* Nos permite trabalhar mais a orientação a objetos
-* Performance otimizada
-* Agilidade
+* Injeção de dependências
+* Gerenciamento de sessões
+* Separação de camadas eficiente
 
 ## JPA com Hibernate
 
